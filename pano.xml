@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node1" hassounds="1" appversion="7.1.5" apprev="20954">
+  <panorama id="node1">
+    <input leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000" levelingpitch="0" overlap="1" levelingroll="0" height="3819" levelbias="0.400" width="3819" leveltilesize="510">
+      <level predecode="0" preload="0" height="3819" width="3819"/>
+      <level predecode="0" preload="0" height="1909" width="1909"/>
+      <level predecode="0" preload="0" height="954" width="954"/>
+      <level predecode="1" preload="1" height="477" width="477"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start tilt="0" fov="100" pan="0" projection="4"/>
+      <flyin tilt="-90" fov="360" pan="0" projection="12"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovfisheye="360" scaletofit="1" pan="360" fovstereographic="330"/>
+    </view>
+    <userdata info="" tags="OutdoorScene" description="" comment="" latitude="" heading="0" title="南门" copyright="" author="" longitude="" customnodeid="" datetime="2026/2/2/周一 11:07" nodeid="node1" source=""/>
+    <hotspots height="0" wordwrap="1" width="100" smoothmovement="0">
+      <label textcolor="0x000000" backgroundcolor="0xffffff" borderalpha="1" backgroundalpha="1" borderradius="1" background="1" bordercolor="0x000000" textalpha="1" height="0" border="1" width="100" enabled="1" wordwrap="1"/>
+      <polystyle backgroundcolor="0x0000ff" borderalpha="1" handcursor="1" bordercolor="0x0000ff" mode="2" backgroundalpha="0.25098"/>
+      <hotspot fov="43.270000000000003" skinid="ht_url" pan="2" description="" url="" id="Point01" target="_blank" customimagewidth="2048" title="" tilt="-90" customimage="media/LOGO.png" distance3D="2581.72" use3D="1" customimageheight="2048"/>
+      <hotspot title="博物馆大厅" tilt="-4.65" skinid="ht_node" pan="-358.13" description="博物馆共分为“营丘古城、太公封地”、“国之大事、在祀与戎”、“钟鸣鼎食、泱泱齐风”三个展区，集中展示遗址内出土的西周早期文化遗存。" url="{node2}" id="Point02" target="$fwd"/>
+    </hotspots>
+    <media>
+      <webelement rotz="89.550" fov="8.590" clickmode="1" permeable="0" handcursor="1" hidepinned="0" height="1000" rotx="-159.040" width="1000" roty="-1.790" code="&lt;iframe src=&quot;https://map.baidu.com/poi/%E9%99%88%E5%BA%84%E5%94%90%E5%8F%A3%E8%A5%BF%E5%91%A8%E9%81%97%E5%9D%80%E5%8D%9A%E7%89%A9%E9%A6%86/@13114552.802893993,4424092.820384745,19z?uid=10fa75bb217c61464251c055&amp;ugc_type=3&amp;ugc_ver=1&amp;device_ratio=2&amp;compat=1&amp;en_uid=10fa75bb217c61464251c055&amp;pcevaname=pc4.1&amp;querytype=detailConInfo&amp;da_src=shareurl&quot; width=&quot;100%&quot; height=&quot;100%&quot; frameborder=&quot;0&quot;>&lt;/iframe>" popoutscaling="100" pan="-17.830" id="tour_map" tilt="-3.130" stretch="1.999" popbackmode="0"/>
+      <sound nodechangekeep="1" pansize="10.000" pan="-1.000" mode="0" field="90.000" id="_background" level="1.000" ambientlevel="0.000" tilt="-1.000" loop="1" tiltsize="10.000" startmutedmobile="0">
+        <source url="media/01..mp3" mono="0"/>
+      </sound>
+      <lensflare alpha="100.000" tilt="13.790" type="2" color="0xffffff" pan="-236.050" id="Lensflare01" blinding="85.000"/>
+    </media>
+    <transition zoomoutpause="1" zoomin="0" zoomfov="40" blendtime="1" zoomafteroutfov="40" softedge="0" zoomafterinfov="140" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" delay="none" zoomout="0" enabled="1"/>
+    <autorotate startloaded="0" noderandom="1" nodefilter="" useanimation="0" speed="0.100" horizonfromdefview="0" nodedelay="5.00" delay="10.00" returntohorizon="0.000" enabled="1"/>
+    <soundstransition transitiontime="2" crossfade="0" enabled="1"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" lockedkeyboard="0" contextfullscreen="1" invertwheel="0" contextprojections="0" speedwheel="1" invertcontrol="1" lockedwheel="0" rubberband="0" sensitivity="8" hideabout="0" zoomcentercursor="1" contextvr="1" lockedkeyboardzoom="0" lockedmouse="0" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node2">
+    <input leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000" levelingpitch="0" overlap="1" levelingroll="0" height="3000" levelbias="0.400" width="3000" leveltilesize="510">
+      <level predecode="0" preload="0" height="3000" width="3000"/>
+      <level predecode="0" preload="0" height="1500" width="1500"/>
+      <level predecode="0" preload="0" height="750" width="750"/>
+      <level predecode="1" preload="1" height="375" width="375"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start tilt="0.12" fov="108.17" pan="-1.39" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovfisheye="360" scaletofit="1" pan="360" fovstereographic="330"/>
+    </view>
+    <userdata info="" tags="" description="" comment="" latitude="" heading="0" title="大厅" copyright="" author="" longitude="" customnodeid="" datetime="2026/2/2/周一 11:07" nodeid="node2" source=""/>
+    <hotspots height="0" wordwrap="1" width="100" smoothmovement="0">
+      <label textcolor="0x000000" backgroundcolor="0xffffff" borderalpha="1" backgroundalpha="1" borderradius="1" background="1" bordercolor="0x000000" textalpha="1" height="0" border="1" width="100" enabled="1" wordwrap="1"/>
+      <polystyle backgroundcolor="0x0000ff" borderalpha="1" handcursor="1" bordercolor="0x0000ff" mode="2" backgroundalpha="0.25098"/>
+      <hotspot title="南门" tilt="-31.37" skinid="ht_node" pan="-183.53" description="" url="{node1}" id="Point01" target="0.0/0.0/100.0"/>
+      <hotspot title="西台阶" tilt="-9.36" skinid="ht_node" pan="-283.66" description="" url="{node3}" id="Point02" target="5.2/-8.2/100.0"/>
+      <hotspot title="东台阶" tilt="-8.23" skinid="ht_node" pan="-80.98" description="" url="{node4}" id="Point03" target="33.0/-2.9/100.0"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="0" pansize="10.000" pan="-0.880" mode="3" field="90.000" id="Element01" level="1.000" ambientlevel="0.000" tilt="-3.820" loop="1" tiltsize="10.000" startmutedmobile="0">
+        <source url="media/--1.mp3" mono="1"/>
+      </sound>
+      <sound nodechangekeep="1" pansize="10.000" pan="-1.000" mode="0" field="90.000" id="_background" level="1.000" ambientlevel="0.000" tilt="-1.000" loop="1" tiltsize="10.000" startmutedmobile="0">
+        <source url="media/01..mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" zoomin="0" zoomfov="40" blendtime="1" zoomafteroutfov="40" softedge="0" zoomafterinfov="140" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" delay="none" zoomout="0" enabled="1"/>
+    <autorotate startloaded="0" noderandom="1" nodefilter="" useanimation="0" speed="0.100" horizonfromdefview="0" nodedelay="5.00" delay="10.00" returntohorizon="0.000" enabled="1"/>
+    <soundstransition transitiontime="2" crossfade="0" enabled="1"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" lockedkeyboard="0" contextfullscreen="1" invertwheel="0" contextprojections="0" speedwheel="1" invertcontrol="1" lockedwheel="0" rubberband="0" sensitivity="8" hideabout="0" zoomcentercursor="1" contextvr="1" lockedkeyboardzoom="0" lockedmouse="0" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000" levelingpitch="0" overlap="1" levelingroll="0" height="3000" levelbias="0.400" width="3000" leveltilesize="510">
+      <level predecode="0" preload="0" height="3000" width="3000"/>
+      <level predecode="0" preload="0" height="1500" width="1500"/>
+      <level predecode="0" preload="0" height="750" width="750"/>
+      <level predecode="1" preload="1" height="375" width="375"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="95.19">
+      <start tilt="-14.96" fov="100" pan="3.06" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min fovpixel="2" tilt="-56.52" pan="0"/>
+      <max tilt="35.56" fov="140" fovfisheye="360" scaletofit="1" pan="360" fovstereographic="330"/>
+    </view>
+    <userdata info="" tags="" description="" comment="" latitude="" heading="95.19" title="西台阶" copyright="" author="" longitude="" customnodeid="" datetime="2026/2/2/周一 11:01" nodeid="node3" source=""/>
+    <hotspots height="0" wordwrap="1" width="100" smoothmovement="0">
+      <label textcolor="0x000000" backgroundcolor="0xffffff" borderalpha="1" backgroundalpha="1" borderradius="1" background="1" bordercolor="0x000000" textalpha="1" height="0" border="1" width="100" enabled="1" wordwrap="1"/>
+      <polystyle backgroundcolor="0x0000ff" borderalpha="1" handcursor="1" bordercolor="0x0000ff" mode="2" backgroundalpha="0.25098"/>
+      <hotspot title="大厅" tilt="-3.19" skinid="ht_node" pan="-21.72" description="" url="{node2}" id="Point01" target="-1.4/0.4/100.0"/>
+      <hotspot title="祭台" tilt="-20.44" skinid="ht_node" pan="0" description="" url="{node5}" id="Point02" target="1.4/-19.6/100.0"/>
+      <hotspot title="东台阶" tilt="-3.67" skinid="ht_node" pan="-356.56" description="" url="{node4}" id="Point03" target="32.4/-4.4/100.0"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="1" pansize="10.000" pan="-1.000" mode="0" field="90.000" id="_background" level="1.000" ambientlevel="0.000" tilt="-1.000" loop="1" tiltsize="10.000" startmutedmobile="0">
+        <source url="media/01..mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" zoomin="0" zoomfov="40" blendtime="1" zoomafteroutfov="40" softedge="0" zoomafterinfov="140" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" delay="none" zoomout="0" enabled="1"/>
+    <autorotate startloaded="0" noderandom="1" nodefilter="" useanimation="0" speed="0.100" horizonfromdefview="0" nodedelay="5.00" delay="10.00" returntohorizon="0.000" enabled="1"/>
+    <soundstransition transitiontime="2" crossfade="0" enabled="1"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" lockedkeyboard="0" contextfullscreen="1" invertwheel="0" contextprojections="0" speedwheel="1" invertcontrol="1" lockedwheel="0" rubberband="0" sensitivity="8" hideabout="0" zoomcentercursor="1" contextvr="1" lockedkeyboardzoom="0" lockedmouse="0" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node4">
+    <input leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000" levelingpitch="0" overlap="1" levelingroll="0" height="3000" levelbias="0.400" width="3000" leveltilesize="510">
+      <level predecode="0" preload="0" height="3000" width="3000"/>
+      <level predecode="0" preload="0" height="1500" width="1500"/>
+      <level predecode="0" preload="0" height="750" width="750"/>
+      <level predecode="1" preload="1" height="375" width="375"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="-63.19">
+      <start tilt="-15.72" fov="100" pan="32.9" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovfisheye="360" scaletofit="1" pan="360" fovstereographic="330"/>
+    </view>
+    <userdata info="" tags="" description="" comment="" latitude="" heading="-63.19" title="东台阶" copyright="" author="" longitude="" customnodeid="" datetime="2026/2/2/周一 11:01" nodeid="node4" source=""/>
+    <hotspots height="0" wordwrap="1" width="100" smoothmovement="0">
+      <label textcolor="0x000000" backgroundcolor="0xffffff" borderalpha="1" backgroundalpha="1" borderradius="1" background="1" bordercolor="0x000000" textalpha="1" height="0" border="1" width="100" enabled="1" wordwrap="1"/>
+      <polystyle backgroundcolor="0x0000ff" borderalpha="1" handcursor="1" bordercolor="0x0000ff" mode="2" backgroundalpha="0.25098"/>
+      <hotspot title="祭台" tilt="-12.86" skinid="ht_node" pan="-323.04" description="" url="{node5}" id="Point01" target="1.4/-20.3/100.0"/>
+      <hotspot title="26号墓葬" tilt="-28.73" skinid="ht_node" pan="-12.84" description="" url="{node6}" id="Point02" target="-12.3/-44.2/92.4"/>
+      <hotspot title="西台阶" tilt="-3.59" skinid="ht_node" pan="-325.35" description="" url="{node3}" id="Point03" target="0.0/0.0/100.0"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="1" pansize="10.000" pan="-1.000" mode="0" field="90.000" id="_background" level="1.000" ambientlevel="0.000" tilt="-1.000" loop="1" tiltsize="10.000" startmutedmobile="0">
+        <source url="media/01..mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" zoomin="0" zoomfov="40" blendtime="1" zoomafteroutfov="40" softedge="0" zoomafterinfov="140" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" delay="none" zoomout="0" enabled="1"/>
+    <autorotate startloaded="0" noderandom="1" nodefilter="" useanimation="0" speed="0.100" horizonfromdefview="0" nodedelay="5.00" delay="10.00" returntohorizon="0.000" enabled="1"/>
+    <soundstransition transitiontime="2" crossfade="0" enabled="1"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" lockedkeyboard="0" contextfullscreen="1" invertwheel="0" contextprojections="0" speedwheel="1" invertcontrol="1" lockedwheel="0" rubberband="0" sensitivity="8" hideabout="0" zoomcentercursor="1" contextvr="1" lockedkeyboardzoom="0" lockedmouse="0" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node5">
+    <input leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000" levelingpitch="0" overlap="1" levelingroll="0" height="3000" levelbias="0.400" width="3000" leveltilesize="510">
+      <level predecode="0" preload="0" height="3000" width="3000"/>
+      <level predecode="0" preload="0" height="1500" width="1500"/>
+      <level predecode="0" preload="0" height="750" width="750"/>
+      <level predecode="1" preload="1" height="375" width="375"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start tilt="-21.05" fov="100" pan="0.56" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovfisheye="360" scaletofit="1" pan="360" fovstereographic="330"/>
+    </view>
+    <userdata info="" tags="" description="" comment="" latitude="" heading="0" title="祭台" copyright="" author="" longitude="" customnodeid="" datetime="2026/2/2/周一 11:01" nodeid="node5" source=""/>
+    <hotspots height="0" wordwrap="1" width="100" smoothmovement="0">
+      <label textcolor="0x000000" backgroundcolor="0xffffff" borderalpha="1" backgroundalpha="1" borderradius="1" background="1" bordercolor="0x000000" textalpha="1" height="0" border="1" width="100" enabled="1" wordwrap="1"/>
+      <polystyle backgroundcolor="0x0000ff" borderalpha="1" handcursor="1" bordercolor="0x0000ff" mode="2" backgroundalpha="0.25098"/>
+      <hotspot title="西台阶" tilt="-0.21" skinid="ht_node" pan="-275.06" description="" url="{node3}" id="Point01" target="0.0/0.0/100.0"/>
+      <hotspot title="东台阶" tilt="-0.54" skinid="ht_node" pan="-84.68" description="" url="{node4}" id="Point02" target="19.3/-9.1/100.0"/>
+      <hotspot title="26号墓葬" tilt="-10.99" skinid="ht_node" pan="-59.71" description="" url="{node6}" id="Point03" target="-12.8/-47.5/85.5"/>
+      <hotspot title="车马坑" tilt="-5.04" skinid="ht_node" pan="-328.18" description="" url="{node10}" id="Point04" target="6.9/-47.1/100.0"/>
+      <hotspot title="3号马坑" tilt="-3.61" skinid="ht_node" pan="-347.02" description="" url="{node9}" id="Point05" target="5.6/-57.4/72.3"/>
+      <hotspot title="36号甲字形墓葬" tilt="-2.67" skinid="ht_node" pan="-19.02" description="" url="{node7}" id="Point06" target="3.2/-55.2/78.8"/>
+      <polyhotspot title="祭坛简介" description="祭坛位于城内中部偏南。东西残存宽度约19米，南北长约34.5米。其中心部位直径5.5-6米，面积近20平方米，残存高度约0.7-0.8米。祭坛内圆外方，系夯筑而成，平面从内向外依次为圆形、方形、长方形及圆形、椭圆形相套叠的夯筑花土堆积，这是国内发现的首座西周早期祭坛。" url="{node11}" id="Poly01" target="$fwd">
+        <polystring>-344.45/-13.57|-327.02/-26.67|-35/-25.62|-16.42/-13.5</polystring>
+      </polyhotspot>
+    </hotspots>
+    <media>
+      <video rotz="-1.000" fov="9.020" nodechangekeep="0" field="90.000" ambientlevel="0.000" clickmode="1" maskimage="media/铜觥-mask.png" handcursor="1" tiltsize="10.000" hidepinned="0" startmutedmobile="1" height="544" rotx="2.060" width="968" poster="media/_preview.jpg" pansize="10.000" roty="-34.290" popoutscaling="100" pan="-3.460" mode="1" id="Element01" level="1.000" tilt="-8.330" stretch="0.827" loop="-1" popbackmode="0">
+        <source url="media/video-1.mp4"/>
+      </video>
+      <sound nodechangekeep="1" pansize="10.000" pan="-1.000" mode="0" field="90.000" id="_background" level="1.000" ambientlevel="0.000" tilt="-1.000" loop="1" tiltsize="10.000" startmutedmobile="0">
+        <source url="media/01..mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" zoomin="0" zoomfov="40" blendtime="1" zoomafteroutfov="40" softedge="0" zoomafterinfov="140" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" delay="none" zoomout="0" enabled="1"/>
+    <autorotate startloaded="0" noderandom="1" nodefilter="" useanimation="0" speed="0.100" horizonfromdefview="0" nodedelay="5.00" delay="10.00" returntohorizon="0.000" enabled="1"/>
+    <soundstransition transitiontime="2" crossfade="0" enabled="1"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" lockedkeyboard="0" contextfullscreen="1" invertwheel="0" contextprojections="0" speedwheel="1" invertcontrol="1" lockedwheel="0" rubberband="0" sensitivity="8" hideabout="0" zoomcentercursor="1" contextvr="1" lockedkeyboardzoom="0" lockedmouse="0" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node10">
+    <input leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000" levelingpitch="0" overlap="1" levelingroll="0" height="3000" levelbias="0.400" width="3000" leveltilesize="510">
+      <level predecode="0" preload="0" height="3000" width="3000"/>
+      <level predecode="0" preload="0" height="1500" width="1500"/>
+      <level predecode="0" preload="0" height="750" width="750"/>
+      <level predecode="1" preload="1" height="375" width="375"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="97.56">
+      <start tilt="-27.88" fov="108.17" pan="6.15" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovfisheye="360" scaletofit="1" pan="360" fovstereographic="330"/>
+    </view>
+    <userdata info="" tags="" description="" comment="" latitude="" heading="97.56" title="车马坑" copyright="" author="" longitude="" customnodeid="" datetime="2026/2/2/周一 11:01" nodeid="node10" source=""/>
+    <hotspots height="0" wordwrap="1" width="100" smoothmovement="0">
+      <label textcolor="0x000000" backgroundcolor="0xffffff" borderalpha="1" backgroundalpha="1" borderradius="1" background="1" bordercolor="0x000000" textalpha="1" height="0" border="1" width="100" enabled="1" wordwrap="1"/>
+      <polystyle backgroundcolor="0x0000ff" borderalpha="1" handcursor="1" bordercolor="0x0000ff" mode="2" backgroundalpha="0.25098"/>
+      <hotspot title="3号马坑" tilt="-13.37" skinid="ht_node" pan="-286.46" description="" url="{node9}" id="Point01" target="6.0/-55.9/78.8"/>
+      <hotspot title="祭台" tilt="-4.13" skinid="ht_node" pan="-53.01" description="" url="{node5}" id="Point02" target="1.1/-21.2/100.0"/>
+      <hotspot title="36号墓葬" tilt="-3" skinid="ht_node" pan="-21.18" description="" url="{node6}" id="Point03" target="-12.9/-43.8/92.4"/>
+      <hotspot title="36号甲字形墓葬" tilt="-3.19" skinid="ht_node" pan="-311.41" description="" url="{node7}" id="Point04" target="2.6/-52.8/85.5"/>
+      <hotspot title="大厅" tilt="7.22" skinid="ht_node" pan="-49.74" description="" url="{node2}" id="Point05" target="0.0/0.0/100.0"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="1" pansize="10.000" pan="-1.000" mode="0" field="90.000" id="_background" level="1.000" ambientlevel="0.000" tilt="-1.000" loop="1" tiltsize="10.000" startmutedmobile="0">
+        <source url="media/01..mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" zoomin="0" zoomfov="40" blendtime="1" zoomafteroutfov="40" softedge="0" zoomafterinfov="140" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" delay="none" zoomout="0" enabled="1"/>
+    <autorotate startloaded="0" noderandom="1" nodefilter="" useanimation="0" speed="0.100" horizonfromdefview="0" nodedelay="5.00" delay="10.00" returntohorizon="0.000" enabled="1"/>
+    <soundstransition transitiontime="2" crossfade="0" enabled="1"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" lockedkeyboard="0" contextfullscreen="1" invertwheel="0" contextprojections="0" speedwheel="1" invertcontrol="1" lockedwheel="0" rubberband="0" sensitivity="8" hideabout="0" zoomcentercursor="1" contextvr="1" lockedkeyboardzoom="0" lockedmouse="0" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node9">
+    <input leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000" levelingpitch="0" overlap="1" levelingroll="0" height="3000" levelbias="0.400" width="3000" leveltilesize="510">
+      <level predecode="0" preload="0" height="3000" width="3000"/>
+      <level predecode="0" preload="0" height="1500" width="1500"/>
+      <level predecode="0" preload="0" height="750" width="750"/>
+      <level predecode="1" preload="1" height="375" width="375"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="-179.97">
+      <start tilt="-47.12" fov="100" pan="5.28" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovfisheye="360" scaletofit="1" pan="360" fovstereographic="330"/>
+    </view>
+    <userdata info="" tags="" description="" comment="" altitude="12.00" latitude="37.072283" heading="-179.97" title="3号马坑" copyright="" author="" longitude="117.796253" customnodeid="" datetime="2025/10/7/周二 15:22" nodeid="node9" source=""/>
+    <hotspots height="0" wordwrap="1" width="100" smoothmovement="0">
+      <label textcolor="0x000000" backgroundcolor="0xffffff" borderalpha="1" backgroundalpha="1" borderradius="1" background="1" bordercolor="0x000000" textalpha="1" height="0" border="1" width="100" enabled="1" wordwrap="1"/>
+      <polystyle backgroundcolor="0x0000ff" borderalpha="1" handcursor="1" bordercolor="0x0000ff" mode="2" backgroundalpha="0.25098"/>
+      <hotspot title="车马坑" tilt="-7.19" skinid="ht_node" pan="-24.25" description="" url="{node10}" id="Point01" target="5.6/-46.5/100.6"/>
+      <hotspot title="祭台" tilt="-1.06" skinid="ht_node" pan="-342.09" description="" url="{node5}" id="Point02" target="1.4/-20.1/100.0"/>
+      <hotspot title="大厅" tilt="7.58" skinid="ht_node" pan="-340.21" description="" url="{node2}" id="Point03" target="0.0/0.0/100.0"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="1" pansize="10.000" pan="-1.000" mode="0" field="90.000" id="_background" level="1.000" ambientlevel="0.000" tilt="-1.000" loop="1" tiltsize="10.000" startmutedmobile="0">
+        <source url="media/01..mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" zoomin="0" zoomfov="40" blendtime="1" zoomafteroutfov="40" softedge="0" zoomafterinfov="140" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" delay="none" zoomout="0" enabled="1"/>
+    <autorotate startloaded="0" noderandom="1" nodefilter="" useanimation="0" speed="0.100" horizonfromdefview="0" nodedelay="5.00" delay="10.00" returntohorizon="0.000" enabled="1"/>
+    <soundstransition transitiontime="2" crossfade="0" enabled="1"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" lockedkeyboard="0" contextfullscreen="1" invertwheel="0" contextprojections="0" speedwheel="1" invertcontrol="1" lockedwheel="0" rubberband="0" sensitivity="8" hideabout="0" zoomcentercursor="1" contextvr="1" lockedkeyboardzoom="0" lockedmouse="0" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node6">
+    <input leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000" levelingpitch="0" overlap="1" levelingroll="0" height="3000" levelbias="0.400" width="3000" leveltilesize="510">
+      <level predecode="0" preload="0" height="3000" width="3000"/>
+      <level predecode="0" preload="0" height="1500" width="1500"/>
+      <level predecode="0" preload="0" height="750" width="750"/>
+      <level predecode="1" preload="1" height="375" width="375"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start tilt="-42.01" fov="100" pan="-12.53" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovfisheye="360" scaletofit="1" pan="360" fovstereographic="330"/>
+    </view>
+    <userdata info="" tags="" description="" comment="" latitude="" heading="0" title="26号墓葬" copyright="" author="" longitude="" customnodeid="" datetime="2026/2/2/周一 11:01" nodeid="node6" source=""/>
+    <hotspots height="0" wordwrap="1" width="100" smoothmovement="0">
+      <label textcolor="0x000000" backgroundcolor="0xffffff" borderalpha="1" backgroundalpha="1" borderradius="1" background="1" bordercolor="0x000000" textalpha="1" height="0" border="1" width="100" enabled="1" wordwrap="1"/>
+      <polystyle backgroundcolor="0x0000ff" borderalpha="1" handcursor="1" bordercolor="0x0000ff" mode="2" backgroundalpha="0.25098"/>
+      <hotspot title="祭台" tilt="-7.16" skinid="ht_node" pan="-224.32" description="" url="{node5}" id="Point01" target="0.7/-20.8/100.0"/>
+      <hotspot title="车马坑" tilt="-2.29" skinid="ht_node" pan="-278.09" description="" url="{node10}" id="Point02" target="5.6/-46.5/100.0"/>
+      <hotspot title="3号马坑" tilt="-3.74" skinid="ht_node" pan="-302.25" description="" url="{node9}" id="Point03" target="5.4/-55.7/78.8"/>
+      <hotspot title="36号甲字形墓葬" tilt="-4.38" skinid="ht_node" pan="-352.8" description="" url="{node7}" id="Point04" target="3.2/-57.6/72.3"/>
+      <hotspot title="大厅" tilt="14.22" skinid="ht_node" pan="-218.74" description="" url="{node2}" id="Point05" target="0.0/0.0/100.0"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="1" pansize="10.000" pan="-1.000" mode="0" field="90.000" id="_background" level="1.000" ambientlevel="0.000" tilt="-1.000" loop="1" tiltsize="10.000" startmutedmobile="0">
+        <source url="media/01..mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" zoomin="0" zoomfov="40" blendtime="1" zoomafteroutfov="40" softedge="0" zoomafterinfov="140" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" delay="none" zoomout="0" enabled="1"/>
+    <autorotate startloaded="0" noderandom="1" nodefilter="" useanimation="0" speed="0.100" horizonfromdefview="0" nodedelay="5.00" delay="10.00" returntohorizon="0.000" enabled="1"/>
+    <soundstransition transitiontime="2" crossfade="0" enabled="1"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" lockedkeyboard="0" contextfullscreen="1" invertwheel="0" contextprojections="0" speedwheel="1" invertcontrol="1" lockedwheel="0" rubberband="0" sensitivity="8" hideabout="0" zoomcentercursor="1" contextvr="1" lockedkeyboardzoom="0" lockedmouse="0" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node7">
+    <input leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000" levelingpitch="0" overlap="1" levelingroll="0" height="3000" levelbias="0.400" width="3000" leveltilesize="510">
+      <level predecode="0" preload="0" height="3000" width="3000"/>
+      <level predecode="0" preload="0" height="1500" width="1500"/>
+      <level predecode="0" preload="0" height="750" width="750"/>
+      <level predecode="1" preload="1" height="375" width="375"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="-89.78">
+      <start tilt="-47.33" fov="100" pan="2.99" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovfisheye="360" scaletofit="1" pan="360" fovstereographic="330"/>
+    </view>
+    <userdata info="" tags="" description="" comment="" latitude="" heading="-89.78" title="36号甲字形墓葬" copyright="" author="" longitude="" customnodeid="" datetime="2026/2/2/周一 11:01" nodeid="node7" source=""/>
+    <hotspots height="0" wordwrap="1" width="100" smoothmovement="0">
+      <label textcolor="0x000000" backgroundcolor="0xffffff" borderalpha="1" backgroundalpha="1" borderradius="1" background="1" bordercolor="0x000000" textalpha="1" height="0" border="1" width="100" enabled="1" wordwrap="1"/>
+      <polystyle backgroundcolor="0x0000ff" borderalpha="1" handcursor="1" bordercolor="0x0000ff" mode="2" backgroundalpha="0.25098"/>
+      <hotspot title="大厅" tilt="5.83" skinid="ht_node" pan="-284.17" description="" url="{node2}" id="Point01" target="0.0/0.0/100.0"/>
+      <hotspot title="35号甲字形墓葬" tilt="-15.91" skinid="ht_node" pan="-30.22" description="" url="{node8}" id="Point02" target="6.2/-53.6/85.5"/>
+      <hotspot title="3号马坑" tilt="-4.81" skinid="ht_node" pan="-340.95" description="" url="{node9}" id="Point03" target="5.7/-57.7/72.3"/>
+      <hotspot title="车马坑" tilt="-2.14" skinid="ht_node" pan="-323.56" description="" url="{node10}" id="Point04" target="5.5/-47.6/100.0"/>
+      <hotspot title="26号墓葬" tilt="-2.05" skinid="ht_node" pan="-267.39" description="" url="{node6}" id="Point05" target="-13.2/-46.5/85.5"/>
+      <hotspot title="祭台" tilt="-1.27" skinid="ht_node" pan="-288.13" description="" url="{node5}" id="Point06" target="1.6/-21.4/100.0"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="1" pansize="10.000" pan="-1.000" mode="0" field="90.000" id="_background" level="1.000" ambientlevel="0.000" tilt="-1.000" loop="1" tiltsize="10.000" startmutedmobile="0">
+        <source url="media/01..mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" zoomin="0" zoomfov="40" blendtime="1" zoomafteroutfov="40" softedge="0" zoomafterinfov="140" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" delay="none" zoomout="0" enabled="1"/>
+    <autorotate startloaded="0" noderandom="1" nodefilter="" useanimation="0" speed="0.100" horizonfromdefview="0" nodedelay="5.00" delay="10.00" returntohorizon="0.000" enabled="1"/>
+    <soundstransition transitiontime="2" crossfade="0" enabled="1"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" lockedkeyboard="0" contextfullscreen="1" invertwheel="0" contextprojections="0" speedwheel="1" invertcontrol="1" lockedwheel="0" rubberband="0" sensitivity="8" hideabout="0" zoomcentercursor="1" contextvr="1" lockedkeyboardzoom="0" lockedmouse="0" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node8">
+    <input leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000" levelingpitch="0" overlap="1" levelingroll="0" height="3000" levelbias="0.400" width="3000" leveltilesize="510">
+      <level predecode="0" preload="0" height="3000" width="3000"/>
+      <level predecode="0" preload="0" height="1500" width="1500"/>
+      <level predecode="0" preload="0" height="750" width="750"/>
+      <level predecode="1" preload="1" height="375" width="375"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view fovmode="2" pannorth="-89.68">
+      <start tilt="-48.29" fov="100" pan="5.82" projection="4"/>
+      <flyin tilt="-90" fov="170" pan="0" projection="9"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovfisheye="360" scaletofit="1" pan="360" fovstereographic="330"/>
+    </view>
+    <userdata info="" tags="" description="" comment="" latitude="" heading="-89.68" title="35号甲字形墓葬" copyright="" author="" longitude="" customnodeid="" datetime="2026/2/2/周一 11:01" nodeid="node8" source=""/>
+    <hotspots height="0" wordwrap="1" width="100" smoothmovement="0">
+      <label textcolor="0x000000" backgroundcolor="0xffffff" borderalpha="1" backgroundalpha="1" borderradius="1" background="1" bordercolor="0x000000" textalpha="1" height="0" border="1" width="100" enabled="1" wordwrap="1"/>
+      <polystyle backgroundcolor="0x0000ff" borderalpha="1" handcursor="1" bordercolor="0x0000ff" mode="2" backgroundalpha="0.25098"/>
+      <hotspot title="36号甲字形墓葬" tilt="-6.89" skinid="ht_node" pan="-202.35" description="" url="{node7}" id="Point01" target="2.7/-52.6/85.5"/>
+      <hotspot title="车马坑" tilt="-2.64" skinid="ht_node" pan="-293.21" description="" url="{node10}" id="Point02" target="5.5/-46.9/100.0"/>
+      <hotspot title="26号墓葬" tilt="-1.2" skinid="ht_node" pan="-250.03" description="" url="{node6}" id="Point03" target="-12.9/-43.9/92.4"/>
+      <hotspot title="大厅" tilt="4.74" skinid="ht_node" pan="-268.12" description="" url="{node2}" id="Point04" target="0.0/0.0/100.0"/>
+    </hotspots>
+    <media>
+      <image rotz="25.759" fov="4.961" roty="18.003" popoutscaling="100" pan="-47.931" id="Element01" tilt="-44.486" clickmode="1" handcursor="1" stretch="0.748" hidepinned="0" height="1660" rotx="31.513" width="2524" popbackmode="0">
+        <source url="media/image-1.png"/>
+      </image>
+      <sound nodechangekeep="1" pansize="10.000" pan="-1.000" mode="0" field="90.000" id="_background" level="1.000" ambientlevel="0.000" tilt="-1.000" loop="1" tiltsize="10.000" startmutedmobile="0">
+        <source url="media/01..mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" zoomin="0" zoomfov="40" blendtime="1" zoomafteroutfov="40" softedge="0" zoomafterinfov="140" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" delay="none" zoomout="0" enabled="1"/>
+    <autorotate startloaded="0" noderandom="1" nodefilter="" useanimation="0" speed="0.100" horizonfromdefview="0" nodedelay="5.00" delay="10.00" returntohorizon="0.000" enabled="1"/>
+    <soundstransition transitiontime="2" crossfade="0" enabled="1"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" lockedkeyboard="0" contextfullscreen="1" invertwheel="0" contextprojections="0" speedwheel="1" invertcontrol="1" lockedwheel="0" rubberband="0" sensitivity="8" hideabout="0" zoomcentercursor="1" contextvr="1" lockedkeyboardzoom="0" lockedmouse="0" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="0"/>
+  </panorama>
+  <panorama id="node11">
+    <input leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" levelbiashidpi="1.000" flat="1" levelingpitch="0" overlap="1" levelingroll="0" height="527" levelbias="0.400" cylinder="1" width="709" leveltilesize="510">
+      <level predecode="0" preload="0" height="527" width="709"/>
+      <level predecode="1" preload="1" height="263" width="354"/>
+      <preview color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start tilt="0" fov="100" pan="0"/>
+      <min fovpixel="2" tilt="-90" pan="0"/>
+      <max tilt="90" fov="140" fovfisheye="360" scaletofit="1" pan="360" fovstereographic="330"/>
+    </view>
+    <userdata info="" tags="Desktop" description="" comment="" latitude="" heading="0" title="" copyright="" author="" longitude="" customnodeid="" datetime="" nodeid="node11" source=""/>
+    <hotspots height="0" wordwrap="1" width="100" smoothmovement="0">
+      <label textcolor="0x000000" backgroundcolor="0xffffff" borderalpha="1" backgroundalpha="1" borderradius="1" background="1" bordercolor="0x000000" textalpha="1" height="0" border="1" width="100" enabled="1" wordwrap="1"/>
+      <polystyle backgroundcolor="0x0000ff" borderalpha="1" handcursor="1" bordercolor="0x0000ff" mode="2" backgroundalpha="0.25098"/>
+      <hotspot title="" tilt="5.37" skinid="ht_node" pan="-1.42" description="" url="{node5}" id="Point01" target="$fwd"/>
+    </hotspots>
+    <media>
+      <sound nodechangekeep="1" pansize="10.000" pan="-1.000" mode="0" field="90.000" id="_background" level="1.000" ambientlevel="0.000" tilt="-1.000" loop="1" tiltsize="10.000" startmutedmobile="0">
+        <source url="media/01..mp3" mono="0"/>
+      </sound>
+    </media>
+    <transition zoomoutpause="1" zoomin="0" zoomfov="40" blendtime="1" zoomafteroutfov="40" softedge="0" zoomafterinfov="140" blendcolor="0x000000" type="crossdissolve" zoomspeed="2" delay="none" zoomout="0" enabled="1"/>
+    <autorotate startloaded="0" noderandom="1" nodefilter="" useanimation="0" speed="0.100" horizonfromdefview="0" nodedelay="5.00" delay="10.00" returntohorizon="0.000" enabled="1"/>
+    <soundstransition transitiontime="2" crossfade="0" enabled="1"/>
+    <flyintransition speed="2.00" enabled="1"/>
+    <animation animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0" useinautorotation="0"/>
+    <control simulatemass="1" lockedkeyboard="0" contextfullscreen="1" invertwheel="0" contextprojections="0" speedwheel="1" invertcontrol="1" lockedwheel="0" rubberband="0" sensitivity="8" hideabout="0" zoomcentercursor="1" contextvr="1" lockedkeyboardzoom="0" lockedmouse="0" dblclickfullscreen="0"/>
+    <vr toggleskinbutton="1" defaulthsscale="100" skinbuttonposition="0"/>
+  </panorama>
+  <masternode>
+    <userdata title="&lt;div class=&quot;ggmarkdown&quot;>&lt;p>&lt;strong>高青西周遗址博物馆&lt;/strong>&lt;/p>&#xa;&lt;div>" copyright="SDCM" author="DL" tags="" description="" comment=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
